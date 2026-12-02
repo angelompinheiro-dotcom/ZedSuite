@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ReferenceInspector } from "@/components/reference-inspector";
 import { useRouter } from "next/navigation";
 import type { FileRecord } from "@/lib/types";
 import { PROJECT_NAME_MAX_LENGTH } from "@/lib/types";
@@ -966,6 +967,7 @@ function DashboardContent() {
         <section className="mb-5 rounded-2xl border border-red-500/30 bg-slate-950 text-white p-5">
           <h2 className="text-2xl font-bold text-red-500">M&amp;M GARAGE — ECU STUDIO</h2>
           <p className="text-sm text-slate-300 mt-1">Editor de calibração automóvel · baseado no ZedSuite</p>
+          <ReferenceInspector />
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
             {["MultiMap Switch", "Drive Mode Tuning", "Soluções automáticas", "Deteção multimarca"].map(name => (
               <div key={name} className="rounded-lg border border-slate-700 p-3">
