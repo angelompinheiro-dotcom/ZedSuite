@@ -27,7 +27,7 @@ use serde::Serialize;
 use std::io::Write;
 use tauri::Emitter;
 
-const GITHUB_REPO: &str = "LeZed97/ZedSuite";
+const GITHUB_REPO: &str = "angelompinheiro-dotcom/ZedSuite";
 
 /// The installer URL comes from the webview: only an asset of a release of
 /// GITHUB_REPO is accepted (the `browser_download_url` that
