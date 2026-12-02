@@ -860,7 +860,7 @@ function DashboardContent() {
               {/* Même wordmark que l'éditeur : « Zed » en dégradé + BETA */}
               <div data-tauri-drag-region className="relative inline-block select-none">
                 <h1 data-tauri-drag-region className="text-xl font-bold">
-                  <span className="bg-gradient-to-r from-red-600 via-red-500 to-orange-500 bg-clip-text text-transparent">Zed</span><span className={isLight ? 'text-slate-900' : 'text-white'}>Suite</span>
+                  <span className="bg-gradient-to-r from-red-600 via-red-500 to-orange-500 bg-clip-text text-transparent">M&amp;M Garage</span><span className={isLight ? 'text-slate-900' : 'text-white'}> ECU Studio</span>
                 </h1>
               </div>
             </div>
@@ -963,6 +963,18 @@ function DashboardContent() {
 
       {/* Main Content */}
       <main className="relative z-10 container mx-auto px-4 pb-8 pt-2">
+        <section className="mb-5 rounded-2xl border border-red-500/30 bg-slate-950 text-white p-5">
+          <h2 className="text-2xl font-bold text-red-500">M&amp;M GARAGE — ECU STUDIO</h2>
+          <p className="text-sm text-slate-300 mt-1">Editor de calibração automóvel · baseado no ZedSuite</p>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
+            {["MultiMap Switch", "Drive Mode Tuning", "Soluções automáticas", "Deteção multimarca"].map(name => (
+              <div key={name} className="rounded-lg border border-slate-700 p-3">
+                <div className="font-semibold">{name}</div>
+                <div className="text-xs text-amber-300 mt-1">Em desenvolvimento — não disponível</div>
+              </div>
+            ))}
+          </div>
+        </section>
         {/* Recent projects — vehicle-style card grid (Autotuner-inspired) */}
         <div style={{ animation: 'slideInFromBottom 0.5s ease-out 0.2s backwards' }}>
           {files.length === 0 ? (
