@@ -1317,10 +1317,10 @@ function DashboardContent() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center gap-3 mb-4">
-              <img src="/zedsuite-icon.svg" alt="ZedSuite" className="w-10 h-10 object-contain" />
+              <img src="/zedsuite-icon.svg" alt="M&MGarage ECU Studio" className="w-10 h-10 object-contain" />
               <div>
-                <h3 className={`text-lg font-semibold leading-tight ${theme === "light" ? "text-slate-900" : "text-white"}`}>ZedSuite</h3>
-                <p className={`text-xs ${theme === "light" ? "text-slate-500" : "text-slate-400"}`}>{appVersion ? `v${appVersion}` : 'ZedSuite'} — Open source, GPL-3.0</p>
+                <h3 className={`text-lg font-semibold leading-tight ${theme === "light" ? "text-slate-900" : "text-white"}`}>M&MGarage ECU Studio</h3>
+                <p className={`text-xs ${theme === "light" ? "text-slate-500" : "text-slate-400"}`}>{appVersion ? `v${appVersion}` : 'M&MGarage ECU Studio'} — Based on ZedSuite, GPL-3.0</p>
               </div>
             </div>
             <p className={`text-sm mb-4 ${theme === "light" ? "text-slate-700" : "text-white/80"}`}>{t.appInfo.intro}</p>
