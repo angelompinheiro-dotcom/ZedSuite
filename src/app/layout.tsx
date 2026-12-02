@@ -19,8 +19,8 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "ZedSuite",
-  description: "Open source ECU map editor (Bosch EDC15/EDC16)",
+  title: "M&MGarage ECU Studio",
+  description: "M&MGarage ECU Studio — editor baseado no ZedSuite (GPL-3.0)",
 };
 
 export default function RootLayout({
